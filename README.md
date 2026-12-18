@@ -14,10 +14,12 @@
 
 # 💫 About Me:
 
-Hi, i'm a seasoned software engineer currently navigating the dynamic landscape of my career with an enduring passion for continuous learning. Unyielding in my pursuit of excellence, I adhere to the belief that determination and diligence are paramount in achieving success in the ever-evolving realm of software engineering. Throughout my journey, I have honed my skills and embraced challenges as opportunities for growth. As I continue to progress in my career, my commitment to improvement remains unwavering, and I aspire to inspire others to embark on their own journey of perpetual development..
+Full-stack web developer in Sousse, Tunisia: React, Next.js, Node.js (Express, Fastify), TypeScript.
+Building CodeSale, a digital-code marketplace (Stripe Connect), with AI coding tools and prompt engineering.
+Previously at RWS (soomy.tn, Diil.tn). Open to full-stack web and React roles.
 
 
-🔭 Currently working on developing, deploying and maintaining Medium Monolithic Projects: **"www.Soomy.tn"** ![](https://www.soomy.tn) (7000+ users [🔗](https://ibb.co/gzZFBzK)) & **"www.Diil.tn"**.<br>🌱 Currently learning **Algorithm & data structure**.<br>🤝 I’m looking for a job as a **Fullstack JS developer**.<br>👯 I’m looking to collaborate on **innovate MERNG/PERN/NextJS projects**.<br>💼 Seeking **an environment or project** where i can apply and further develop my skills. <br>⚡ I truly **enjoy** developing and expanding my knowledge in *web development* and *dev-ops*. <br> 👨‍💻 Read my articles & tutorials at <a href="https://medium.com/@darkpsinight" target="_blank">![Medium](https://img.shields.io/badge/Medium-000000.svg?style=for-the-badge&logo=Medium&logoColor=white)</a> https://medium.com/@darkpsinight
+🔭 Currently working on developing, deploying and maintaining Medium Monolithic Projects: **"www.Soomy.tn"** ![](https://www.soomy.tn) (7000+ users) & **"www.Diil.tn"**.<br>🌱<br>🤝 I’m looking for a job as a **Fullstack JS developer**.<br>👯 I’m looking to collaborate on **innovate MERNG/PERN/NextJS projects**.<br>💼 Seeking **an environment or project** where i can apply and further develop my skills. <br>⚡ I truly **enjoy** developing and expanding my knowledge in *web development* and *dev-ops*. <br> 👨‍💻 Read my articles & tutorials at <a href="https://medium.com/@darkpsinight" target="_blank">![Medium](https://img.shields.io/badge/Medium-000000.svg?style=for-the-badge&logo=Medium&logoColor=white)</a> https://medium.com/@darkpsinight
 
 
 # 💻 Tech Stack:
